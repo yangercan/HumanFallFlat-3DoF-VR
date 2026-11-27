@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <GameDir Condition="'$(GameDir)' == ''">E:\SteamLibrary\steamapps\common\Human Fall Flat</GameDir>
+    <ManagedDir>$(GameDir)\Human_Data\Managed</ManagedDir>
+    <BepInExCoreDir>$(GameDir)\BepInEx\core</BepInExCoreDir>
+    <PluginOutDir>$(GameDir)\BepInEx\plugins\HFFVR</PluginOutDir>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+</Project>
